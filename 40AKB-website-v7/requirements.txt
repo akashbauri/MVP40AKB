@@ -1,0 +1,6 @@
+streamlit>=1.40.0,<2
+Pillow
+requests
+python-dotenv
+SpeechRecognition>=3.10
+google-auth>=2.29
